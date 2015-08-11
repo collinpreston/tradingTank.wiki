@@ -1,3 +1,3 @@
-## Simulator:
+## Simulator
 
-## Data Creator:
+## Data Creator
