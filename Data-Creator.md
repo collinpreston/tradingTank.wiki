@@ -1,0 +1,4 @@
+### About
+The data creator in Trading Tank is designed to allow users to create their own test data that is either spoofing a real data source (Symbol) or is completely unique.  Giving users the ability to quickly and easily design their own backtesting data means that algorithms can be better tested to insure their effectiveness with settings that have not been made present in historical data sets.  
+### How it works
+The data creator gives users the ability to control numerous straightforward configurations that will influence their data creation output in some unique form.  When it comes time to producing the data, users are able to control the whole production with merely the movement of their mouse.  By moving their mouse in various X and Y directions, users can control the Bid/Ask price and Volume of the data being created.
